@@ -1,0 +1,1 @@
+import React from \'react\';\nimport SalesData from \'../../components/SalesData\';\n\nfunction Home() {\n  return (\n    <div>\n      <SalesData />\n    </div>\n  );\n}\n\nexport default Home;\n
